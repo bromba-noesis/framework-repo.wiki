@@ -1,5 +1,5 @@
 - a
-&nbsp;
-- b
 <br/><br/>
+- b
+<br/>
 - c
