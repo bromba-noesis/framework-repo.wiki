@@ -4,3 +4,5 @@
 * [0.0.4](https://github.com/bromba-noesis/framework-repo/wiki/0.0.4)
 Latest deployments by version: <br/><br/>
 * [0.0.4](https://github.com/bromba-noesis/framework-repo/wiki/0.0.4)
+Latest deployments by version: <br/><br/>
+* [0.0.4](https://github.com/bromba-noesis/framework-repo/wiki/0.0.4)
