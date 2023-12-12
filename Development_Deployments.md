@@ -1,3 +1,3 @@
 | Date | Hour | Commit ID | Branch | Image Tag |
 |------|------|-----------|--------|-----------|
-| 2023-12-11 | 23:45:12 | bd2c68641dff17805be93020aa6dbb9880fc3210 | main | 0.0.1 |
+| 2023-12-12 | 14:51:09 | cfc3cceafd21f64d763ea39803aaf8c3fe13d885 | main | tags/0.0.1 |
